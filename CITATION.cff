@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Code supplement: Mapping environmental suitability for in-stream wetland placement across Europe using regional machine learning"
+type: software
+authors:
+  - family-names: "Guaman Pintado"
+    given-names: "Pamela Maricela"
+    affiliation: "University of Tartu"
+  - family-names: "Uuemaa"
+    given-names: "Evelyn"
+    affiliation: "University of Tartu"
+repository-code: "https://github.com/LandscapeGeoinformatics/wetland_suitability_europe"
+license: MIT
+keywords:
+  - In-stream wetlands
+  - Suitability mapping
+  - Random Forest
+  - Spatial machine learning
+  - Geoinformatics
+  - Europe
