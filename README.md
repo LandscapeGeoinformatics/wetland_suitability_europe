@@ -1,4 +1,4 @@
-# Code supplement: Mapping environmental suitability for in-stream wetland placement across Europe using regional machine learning
+# Code supplement to "Mapping environmental suitability for in-stream wetland placement across Europe using regional machine learning"
 
 This repository contains the code developed for mapping environmental suitability for in-stream wetland placement across Europe. The modelling framework combines geospatial data, regional Random Forest models, spatial validation and expert knowledge to support wetland planning at the continental scale.
 
