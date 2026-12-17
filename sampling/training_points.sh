@@ -20,7 +20,7 @@ export VSI_CACHE=TRUE
 
 cd /path/to/sampling/
 
-/usr/bin/time -v python training_points_reg_b.py \
+/usr/bin/time -v python training_points.py \
   --wetlands /path/to/wetlands_intersected.tif \
   --nonwetlands /path/to/non_wetlands_intersected.tif \
   --koppen /path/to/koppen_b.tif \
