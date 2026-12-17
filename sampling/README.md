@@ -1,0 +1,1 @@
+This directory contains Python scripts and SLURM job scripts for balanced sampling of wetland and non-wetland points and extraction of environmental predictors, including 3 × 3 neighbourhood statistics.
