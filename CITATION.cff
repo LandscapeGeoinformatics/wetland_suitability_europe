@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Code supplement: Mapping environmental suitability for in-stream wetland placement across Europe using regional machine learning"
+title: 'Code supplement to "Mapping environmental suitability for in-stream wetland placement across Europe using regional machine learning"'
 type: software
 authors:
   - family-names: "Guaman Pintado"
