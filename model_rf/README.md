@@ -1,0 +1,1 @@
+This directory contains Python and SLURM scripts for Random Forest model training, hyperparameter optimisation, recursive feature elimination with spatial cross-validation (RFECV), and model performance evaluation using kNNDM folds.
