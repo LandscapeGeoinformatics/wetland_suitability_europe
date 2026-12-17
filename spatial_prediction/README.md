@@ -1,0 +1,1 @@
+This directory contains Python and SLURM scripts for tile-based spatial prediction using trained regional Random Forest models, raster mosaicking and generation of continuous environmental suitability maps.
